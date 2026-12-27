@@ -45,6 +45,10 @@ The skill is small. Each time, your assistant loads the current steps and the li
 
 On the website you can save what you did with "Done today". A personal code of 6 letters and digits keeps that history together, without an account. This copy of the skill has no code in it. To get one, use "Copy skill" on [gymwod.bottarga.uk](https://gymwod.bottarga.uk), or give your assistant a code you already have.
 
+## For the website
+
+The Gym WOD website gives out this same file with "Copy skill". The parts between marks such as `<!--CODE-->` and `<!--/CODE-->` are what it changes for each person and assistant: their code, the address of their progress, and how their assistant remembers things. What stands between the marks here is for a copy without a code. Assistants don't mind the marks.
+
 ## Languages
 
 The website and the names of movements are in English, Spanish, Portuguese, Turkish and Chinese. The assistant answers in your language.
