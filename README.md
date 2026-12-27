@@ -1,6 +1,16 @@
 # Gym WOD skill
 
-A skill that lets an AI assistant plan gym and home workouts, cardio, yoga, Pilates, stretching and gentle movements for seniors, and put them in your calendar. Every movement links to a page with a moving 3D figure on [gymwod.bottarga.uk](https://gymwod.bottarga.uk).
+A skill that lets an AI assistant plan your training and put it in your calendar. Every movement links to a page with a moving 3D figure on [gymwod.bottarga.uk](https://gymwod.bottarga.uk).
+
+It plans:
+
+- Strength workouts for the gym or home: dumbbells, barbell, kettlebell, machines, cables, bands or body weight
+- A week or a programme of training, at your level
+- Calisthenics, from the first pull-up to levers and handstands
+- CrossFit workouts, such as Cindy or Fran, with easier versions
+- Running, from walking to 5 km, and other cardio: rowing, cycling, swimming, walking
+- Yoga, Pilates, stretching and warm-ups
+- Gentle mobility for seniors
 
 ## Install
 
@@ -14,8 +24,10 @@ Then ask for something like:
 
 - "Plan a 30 minute dumbbell workout for today"
 - "A week of training, three days, at home without equipment"
-- "Gentle chair exercises for my mother"
+- "A push, pull, legs split for the gym, and put it in my calendar"
 - "From walking to running 5 km in eight weeks"
+- "Do Cindy with me, but easier"
+- "Swap the barbell squat for something without a rack"
 
 ## How it works
 
