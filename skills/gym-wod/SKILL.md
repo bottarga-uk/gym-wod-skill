@@ -1,6 +1,6 @@
 ---
 name: gym-wod
-description: Plan strength workouts for the gym or home (dumbbells, barbell, kettlebell, machines, bands, body weight), calisthenics, CrossFit workouts, running and other cardio (walks, rowing, swimming, cycling), yoga, Pilates, stretching and gentle mobility for seniors, and put them in the person's calendar: as tasks in Cadence, the week planner that shows them next to Apple and Google calendars, or as events in Apple Calendar or Google Calendar. Each movement gets a link that shows it in 3D. Use when they want a workout, a walk, a run, a ride, a class, a stretch, a training plan or week (also from walking to running, or for 5 km), a named CrossFit workout or a single exercise, want to swap an exercise, move a planned workout or see how a movement is done.
+description: Plan strength workouts for the gym or home (dumbbells, barbell, kettlebell, machines, bands, body weight), calisthenics, CrossFit workouts, running and other cardio (walks, rowing, swimming, cycling), yoga, Pilates, stretching and gentle mobility for seniors, and put them in the person's calendar, as tasks in Cadence, the week planner that shows them next to Apple and Google calendars, or as events in Apple Calendar or Google Calendar. Each movement gets a link that shows it in 3D. Use when they want a workout, a walk, a run, a ride, a class, a stretch, a training plan or week (also from walking to running, or for 5 km), a named CrossFit workout or a single exercise, want to swap an exercise, move a planned workout or see how a movement is done.
 ---
 
 
