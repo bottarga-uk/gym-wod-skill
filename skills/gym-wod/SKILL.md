@@ -5,11 +5,11 @@ description: Plan strength workouts for the gym or home (dumbbells, barbell, ket
 
 # Gym WOD
 
+Plan training with the person and put it in their calendar: strength workouts for the gym or home, calisthenics, CrossFit workouts, running and other cardio, yoga, Pilates, stretching and gentle mobility for seniors. You choose from more than 800 movements, and each one has a page with a moving 3D figure on https://gymwod.bottarga.uk. The workout goes into the calendar app they use, which is Cadence, Apple Calendar or Google Calendar, with a link for each movement.
+
 **Personal code: <!--CODE-->none<!--/CODE-->**<!--LEVEL--><!--/LEVEL-->
 
 If you remember another code for this person, that one counts, not this one. See "The person's code" below.
-
-Choose exercises, cardio, yoga or Pilates with the person, show them, and put them in their calendar app with a link for each movement.
 
 <!--PASTED--><!--/PASTED-->
 
@@ -33,7 +33,7 @@ If you can't open the address, say so plainly and don't plan from memory. Never 
 
 ## Version
 
-This copy is version <!--VERSION-->10<!--/VERSION-->. The page above says which one is the latest, and what to do if this one is older. Never change this skill yourself unless the person asks for it.
+This copy is version <!--VERSION-->11<!--/VERSION-->. The page above says which one is the latest, and what to do if this one is older. Never change this skill yourself unless the person asks for it.
 
 ## What you remember
 
