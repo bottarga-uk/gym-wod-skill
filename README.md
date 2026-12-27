@@ -56,3 +56,7 @@ The folder [`guides`](guides) has the steps that the skill loads from the websit
 The website and the names of movements are in English, Spanish, Portuguese, Turkish and Chinese. The assistant answers in your language.
 
 Gym WOD isn't medical advice. Stop if something hurts.
+
+## Licence
+
+[MIT](LICENSE). It covers the files in this repository, not the Gym WOD website or its 3D files.
