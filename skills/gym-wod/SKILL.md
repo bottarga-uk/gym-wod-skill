@@ -28,7 +28,7 @@ If you can't open the address, say so plainly and don't plan from memory. Never 
 
 ## Version
 
-This copy is version 9. The page above says which one is the latest, and what to do if this one is older. Never change this skill yourself unless the person asks for it.
+This copy is version 10. The page above says which one is the latest, and what to do if this one is older. Never change this skill yourself unless the person asks for it.
 
 ## The person's code
 
