@@ -47,7 +47,9 @@ On the website you can save what you did with "Done today". A personal code of 6
 
 ## For the website
 
-The Gym WOD website gives out this same file with "Copy skill". The parts between marks such as `<!--CODE-->` and `<!--/CODE-->` are what it changes for each person and assistant: their code, the address of their progress, and how their assistant remembers things. What stands between the marks here is for a copy without a code. Assistants don't mind the marks.
+The Gym WOD website gives out `skills/gym-wod/SKILL.md` with "Copy skill". The parts between marks such as `<!--CODE-->` and `<!--/CODE-->` are what it changes for each person and assistant: their code, the address of their progress, and how their assistant remembers things. What stands between the marks here is for a copy without a code. Assistants don't mind the marks.
+
+The folder [`guides`](guides) has the steps that the skill loads from the website each time: how to plan and put a workout in a calendar (`guide.md`), how to design a week (`training.md`), and the guides for running, cardio, calisthenics, CrossFit, yoga and Pilates, and seniors. They are here so that anyone can read what an assistant is told. The website fills in the places such as `{{TRAINING}}` with its addresses and its lists of movements, so an assistant reads them there, at the addresses in the skill, and not in this folder. `npx skills add` doesn't install them.
 
 ## Languages
 

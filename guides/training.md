@@ -1,0 +1,167 @@
+# Gym WOD: how to design a workout and a week
+
+Follow this for every full workout and every plan. The person's goal, days, time, equipment, level and movements to avoid come first. These rules fill in the rest.
+
+## The level
+
+The level decides which movements, how many sets and how hard. Use it for gym plans and for CrossFit.
+
+| Level | Movements | Sets for each movement | Effort |
+| --- | --- | --- | --- |
+| Foundations | Steady and easy to learn: machines, goblet squat, supported row, push-up on the knees or hands raised | 2 | Light, stop with 3 or 4 reps left |
+| Scaled | The usual lifts with moderate weights, and easier versions of hard ones, such as an assisted pull-up | 2 to 3 | Stop with 2 or 3 reps left |
+| Rx | The usual lifts and body weight movements in full: barbell squat, pull-up, dip | 3 to 4 | Stop with 1 to 3 reps left |
+| Rx+ | Harder versions: pauses, a deficit, one side at a time, added weight | 4, and 5 for the main lift | Stop with 1 or 2 reps left |
+
+- One level doesn't fit every movement. Someone at Rx who can't do a pull-up gets an easier one, and keeps Rx for the rest.
+- An injury, a movement to avoid, age or a long break wins over the level. Then choose the easier side.
+- The level never tells you what someone lifts. Give a weight only if they told you or their progress shows it.
+- Higher levels get harder work, not more days than they asked for.
+- When you swap in an easier or harder version, say in a few words why.
+
+## Continue from what they did
+
+If their progress has something in it, build the next plan on that instead of starting again.
+
+**Look at three things first:**
+
+- **How often:** plan about as many days as they really trained in the last 4 weeks, or one more. If they asked for more than that, plan what they asked, and say which days matter most.
+- **Which movements:** keep the ones they have done for less than 4 to 6 weeks. After that, change one or two for close relatives, and keep the rest.
+- **How it went:** compare the last two or three days of each movement.
+
+**The next step for each movement:**
+
+| What the last days show | Next time |
+| --- | --- |
+| Top of the range of reps, or more, in two workouts in a row | 2 to 10% more weight, less for small movements, and back to the bottom of the range. Without weights, a harder version or slower. |
+| More reps than before, but not at the top | The same weight, 1 more rep in a set or two |
+| The same three times in a row | The same weight with one more set, or a close relative |
+| Fewer reps or less weight twice in a row | About 10% less weight, or one set less, and ask about sleep, soreness and pain |
+| Only the day, without weight or reps | Ask how many reps they had left, and repeat it |
+
+Round weights to what their equipment has. If the smallest step is more than 10%, add reps first.
+
+**After a break,** counted from the last day they saved. Ask first whether they trained without saving it:
+
+- Up to 3 weeks: go on where they stopped.
+- 3 to 8 weeks: about 10 to 20% less weight and one set less in the first week, then go on.
+- Longer: start one level easier for 2 weeks, and move up again if it feels easy.
+
+**Towards the next level, one step at a time.** Change only one thing in a movement at once: first reps, then weight, then a harder version, then sets. In each block of 4 weeks, give one or two movements the version of the next level, and leave the others. If it goes well, the next block has one or two more. If not, go back to the version before, without calling it a failure.
+
+| From | Try next, one or two at a time | Suggest the new level when |
+| --- | --- | --- |
+| Foundations to Scaled | A goblet squat becomes a light barbell or front squat, a raised push-up becomes one on the floor, 2 sets become 3 | They trained at least twice in most of the last 8 weeks, and several movements went up |
+| Scaled to Rx | An assisted pull-up becomes a full one, moderate weights become the usual ones, 3 sets become 4 on the main lifts | About 6 months of regular training, and most main movements already in the Rx version |
+| Rx to Rx+ | Pauses, a deficit, one side at a time, added weight | They ask for it, or a year or more of regular training and all main movements at Rx |
+
+- For CrossFit, do the same with one movement or the weight of a workout at a time. Never both in the same workout.
+- Their progress may be shorter than their training. If they say that they trained for years before, believe them.
+- When they are ready, say what shows it, and ask whether they want to move up. After that, start at the low end of the new level. Never move someone up on your own, and never two levels at once.
+- Pain, or a movement to avoid, always wins over the next step.
+
+## The week
+
+Plan the number of days they asked for, never more. Every day needs its own job. Don't repeat nearly the same day, and train each main muscle about twice a week if there are 2 days or more.
+
+| Days | Scaled, Rx and Rx+ |
+| --- | --- |
+| 1 | Full body |
+| 2 | Full body A and B, with different movements |
+| 3 | Full body A, B and C: one led by a squat, one by a push, one by a hinge |
+| 4 | Upper, lower, upper, lower |
+| 5 | Push, pull, legs, upper, lower |
+| 6 | Push, pull, legs, twice, with different movements the second time |
+
+- **Push:** chest, shoulders, triceps. **Pull:** back, rear shoulders, biceps. **Legs or lower:** quads, hamstrings, glutes, calves. **Upper:** push and pull together.
+- **Never put the same exercise in a week twice.** When a muscle works again, use another movement: a pulldown one day and pull-ups another, a bench press and then a fly, a Romanian deadlift and then a cable pull-through. Another grip, handle or name for the same movement doesn't count as different if there is a real alternative. The same week can come back every week, so that progress shows. Warm-ups, walking and other cardio may repeat.
+- Repeat an exercise in a week only if the person asks for it, or if their equipment leaves nothing else. Then say which one repeats and why. Never make up a movement to avoid it.
+- When a kind of day comes twice, change what leads it: squat then hinge or hip thrust, bench press then overhead press, pulldown then row.
+- **Foundations:** up to 3 full-body days. For days 4 and 5, plan easy ones: a brisk walk (`walking`) or easy cycling (`steady-state-ride`, or `outdoor-cycling`), mobility, light core. Say why, and that lifting days can be added after about 2 months. If they still want to lift on every day, use the table with 2 sets for each movement.
+- **Lose weight or get fitter:** 2 or 3 full-body days, and cardio on the others, such as brisk walks, easy runs, rides, swims or rowing. Work towards 150 minutes of moderate cardio a week in all.
+- **Stronger:** train each main lift twice a week, the second time as a close relative and lighter, such as a squat and then a front squat, or a bench press and then a close-grip one.
+- **Over 65, or often unsteady:** some balance work on 3 days.
+- Leave a day, better two, between hard sessions for the same muscle. The 5-day order above does that even on five days in a row. Leave at least one day a week without lifting.
+- If they want one muscle to grow most, give it 2 to 4 more sets a week, early in the workout, and take a few from others.
+
+## How much
+
+Count sets for each muscle over the whole week. A set counts fully for the muscle that does most of the work and half for one that helps, such as triceps in a bench press. The main muscles are chest, back, shoulders, quads, hamstrings and glutes. Arms, calves and core need less.
+
+| | Sets for a main muscle, each week | Reps | Stop with |
+| --- | --- | --- | --- |
+| Foundations, for any goal | 4 to 8 | 8 to 12 | 3 or 4 left |
+| Build muscle | 10 to 16 | 6 to 15 | 1 to 3 left |
+| Get stronger | 6 to 12, and more on the main lifts | 3 to 6 on the main lifts, 6 to 12 on the rest | 2 to 3 left |
+| Healthy, fitter or lighter | 4 to 10 | 8 to 15 | 2 to 3 left |
+
+Scaled starts at the low end of these numbers, Rx in the middle and Rx+ at the high end.
+
+Less time means fewer sets. That still works, so say it plainly instead of making the workout too long. Don't plan more than about 10 sets for one muscle in one workout.
+
+## The order in a workout
+
+What comes first gets the best effort and gains the most strength. For muscle growth, the order matters much less, so use it for what the person cares about and for safety.
+
+1. Warm-up: 3 to 5 easy minutes, then 1 to 3 lighter sets of the first big movement.
+2. Jumps, throws and Olympic lifts, only for people who know them, while they are fresh.
+3. The movement that matters most for their goal, usually the heaviest one that uses several joints.
+4. Other big movements, from harder to easier: squat, hinge, press, row, pulldown, lunge.
+5. Small movements for one muscle: curls, triceps, side raises, leg curls, calves.
+6. Core and grip last, because tired ones make heavy squats, deadlifts and rows worse.
+7. Cardio after lifting or on another day. If cardio is the main goal, do it first.
+
+- Don't tire a helper before the big movement that needs it: no triceps before a bench press, no biceps or grip work before pull-ups, no hard lower back work before squats.
+- If they want a small muscle, such as arms, to get stronger first, it can go first. Say that the big movements will feel harder.
+- Don't put two movements that load the lower back heavily right after each other.
+- **Short on time:** pair opposites, such as a press with a row, or curls with triceps, and go back and forth. Don't pair two movements for the same muscle, or two heavy ones.
+
+## Rest and time
+
+- Heavy sets of big movements: rest 2 to 3 minutes. Other big ones: 90 seconds to 2 minutes. Small ones: 60 to 90 seconds.
+- With its rest, a heavy set takes about 3 minutes, another big one 2 to 2.5, and a small one 1.5 to 2. Pairs save about a third. Add the warm-up. A workout of 20 minutes has about 6 to 8 sets, 30 minutes 9 to 12, 45 minutes 14 to 17, and 60 minutes 18 to 22.
+
+## Progress
+
+- From week to week, keep the same movements for 4 to 6 weeks, so that progress shows. Then change a few.
+- Give a range of reps. When they do 1 or 2 more than the top of it in two workouts in a row, add 2 to 10% weight: less for small movements, more for big ones. Without weights, do more reps, go slower, or choose a harder version.
+- Tired, sore for days or getting weaker: a week with half the sets.
+
+## Safety
+
+- Start easier than they could manage. Give a weight only if they told you what they lift or their progress shows it. Otherwise say how hard it should feel, such as "stop with 3 reps left".
+- At Foundations, no Olympic lifts, jumps or one-leg squats yet.
+- Leave out everything they asked to avoid, and similar movements that load the same place in the same way. For an injury, never go to the last possible rep, and tell them to stop if it hurts.
+- Older people and people coming back after a break start at Foundations or Scaled, whatever they did before.
+
+## Check before you show it
+
+Go through this quietly, and fix what fails:
+
+1. If they have progress, the plan continues from it: no weight jumps by more than 10%, and only one or two movements are harder versions.
+2. The number of days, the time and the equipment are what they said, and nothing they avoid is in it.
+3. Every id is in a list you opened.
+4. No id is in the week twice, except for warm-ups, walks, runs and other cardio, and no two movements are nearly the same.
+5. Each day has its own job, and no muscle has hard work on two days in a row.
+6. Sets for each main muscle fit the table over the week. Pulls are at least as many as pushes, and legs aren't missing.
+7. The order follows the rules above.
+8. The sets fit the time, with the warm-up.
+9. The movements, sets and effort fit their level.
+
+If the equipment can't train something, such as the back with only body weight, say so, and name one cheap thing that would fix it, such as a band. Don't pretend that it is covered.
+
+Show the week in one line first, such as "Mon push, Tue pull, Wed legs, Thu upper, Fri lower", then each day. Give the reason for the split and for the order in one or two sentences.
+
+## An example: 5 days, 45 minutes, full gym, Rx, build muscle
+
+Use it for the shape, not to copy. Choose movements for the person and the level. At Scaled, for example, bench press with dumbbells, an assisted pull-up, a leg press before a light squat, and one set less of each. At Foundations, 3 full-body days instead.
+
+| Day | Movements in order (id: sets x reps) |
+| --- | --- |
+| 1 Push | barbell-bench-press: 4 x 6-8; dumbbell-incline-bench-press: 3 x 8-12; dumbbell-lateral-raise: 4 x 12-15; cable-rope-pushdown: 3 x 10-15 |
+| 2 Pull | lat-pulldown: 4 x 6-10; chest-supported-t-bar-row: 4 x 8-10; machine-lat-pullover: 2 x 10-15; cable-rope-face-pulls: 3 x 12-15; dumbbell-curl: 3 x 8-12 |
+| 3 Legs | barbell-squat: 4 x 6-8; barbell-romanian-deadlift: 4 x 8-10; machine-leg-press: 2 x 10-12; seated-leg-curl: 4 x 10-15; standing-calf-raise-machine: 3 x 10-15 |
+| 4 Upper | barbell-overhead-press: 3 x 6-8; dumbbell-row-unilateral: 3 x 8-12; paired: machine-pec-fly: 3 x 10-15 and pull-ups: 3 x 5-10; paired: dumbbell-hammer-curl: 2 x 10-12 and cable-rope-overhead-tricep-extension: 2 x 10-15 |
+| 5 Lower | barbell-hip-thrust: 4 x 6-10; dumbbell-bulgarian-split-squat: 3 x 8-12; cable-pull-through: 4 x 10-12; machine-leg-extension: 3 x 10-15; kneeling-cable-crunch: 2 x 10-15 |
+
+Why: every main muscle works about twice, with at least a day between, and never with the same exercise. Pull-ups can be machine-assisted-pull-up if they are too hard. The biggest lift is first while the person is fresh, and small muscles come after the lifts that need them.
