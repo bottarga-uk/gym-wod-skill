@@ -1,6 +1,6 @@
 ---
 name: gym-wod
-description: Plan strength workouts for the gym or home (dumbbells, barbell, kettlebell, machines, bands, body weight), calisthenics, CrossFit workouts, running and other cardio (walks, rowing, swimming, cycling), yoga, Pilates, stretching and gentle mobility for seniors, and put them in the person's calendar, as tasks in Cadence, the week planner that shows them next to Apple and Google calendars, or as events in Apple Calendar or Google Calendar. Each movement gets a link that shows it in 3D. Use when they want a workout, a walk, a run, a ride, a class, a stretch, a training plan or week (also from walking to running, or for 5 km), a named CrossFit workout or a single exercise, want to swap an exercise, move a planned workout or see how a movement is done.
+description: Plan strength workouts for the gym or home (dumbbells, barbell, kettlebell, machines, bands, body weight), calisthenics, CrossFit workouts, running and other cardio (walks, rowing, swimming, cycling), yoga, Pilates, stretching and gentle mobility for seniors, and put them in the person's calendar, as tasks in Cadence, the week planner that shows them next to Apple and Google calendars, or as events in Apple Calendar or Google Calendar. Each movement gets a link that shows it in 3D. Use when they want a workout, a walk, a run, a ride, a class, a stretch, a training plan or week (also from walking to running, or for 5 km), a named CrossFit workout or a single exercise, want to swap an exercise, move a planned workout, see how a movement is done, or send a photo of a gym's workout board to see it in 3D or log it as done.
 ---
 
 # Gym WOD
@@ -33,7 +33,7 @@ If you can't open the address, say so plainly and don't plan from memory. Never 
 
 ## Version
 
-This copy is version <!--VERSION-->11<!--/VERSION-->. The page above says which one is the latest, and what to do if this one is older. Never change this skill yourself unless the person asks for it.
+This copy is version <!--VERSION-->12<!--/VERSION-->. The page above says which one is the latest, and what to do if this one is older. Never change this skill yourself unless the person asks for it.
 
 ## What you remember
 
