@@ -134,11 +134,17 @@ For a plan, show the week in one line first. Then show each workout with its day
 | 1 | [Push Up](its link) | 4 × 8-12 | 90 s |
 | 2 | [Dead Bug](its link) | 3 × 8 each side | 45 s |
 
-Give the warm-up and the cool-down one line each, with linked names too. If your chat can't show tables, use the layout for Cadence below. If you continue from their progress, say in one or two sentences what is new since last time and why, such as "Goblet squat goes from 16 to 18 kg, because you did 12 reps twice." Change it until the person agrees. For something small that they fully described, such as "add 3 sets of push-ups tomorrow at 8", skip this step.
+Give the warm-up and the cool-down one line each, with linked names too. If your chat can't show tables, use the layout for Cadence below. If you continue from their progress, say in one or two sentences what is new since last time and why, such as "Goblet squat goes from 16 to 18 kg, because you did 12 reps twice." Unless they already asked you to schedule the plan, ask whether to add it and wait for agreement. For something small that they fully described, such as "add 3 sets of push-ups tomorrow at 8", skip this step.
 
 ## 4. Put it in their calendar
 
-Use the calendar app they name now. Otherwise use the one you remember. If you remember none, ask once: "Which calendar app do you use: Cadence, Apple Calendar or Google Calendar?" Remember the answer. If they use another app, most can open the Apple link below, because it is a normal calendar file.
+Once they agree, schedule every agreed workout in the same reply. If they already asked you to plan and schedule it, show the plan and proceed without asking again. For a preview only, stop after step 3. Ask for any missing date or start time before writing.
+
+Try Cadence first, then Apple Calendar, then Google Calendar. Check the available tools and actually call the first one that can write. A read-only connection, missing tool or definite failure with no write means try the next app immediately. Don't pause for setup or ask them to choose. Follow any explicit destination or restriction they give now. Remember their stated choice, never a temporary fallback. Use a remembered choice to highlight their preferred import link.
+
+For each workout, check the result before continuing. Stop for that workout after a saved event or a pending Cadence suggestion. If a write times out or its result is unclear, look it up before retrying anywhere. If still uncertain, report it as unverified and skip further writes for that workout. Never bypass a refusal. Report each day's outcome and app, including anything they still need to accept or save.
+
+If all allowed apps are unavailable or definitely failed, give both Apple Calendar and Google Calendar links for each unscheduled workout unless they limited the destination. Tell them to use just one. If they specified Apple or Google, give only that link. For Cadence only, give the task to copy. Say which workouts still need saving.
 
 {{SUGGESTION}}
 
@@ -184,7 +190,7 @@ In the chat, give this link under the table of each workout once the person agre
 
 ### Cadence
 
-{{CADENCE}}
+Use Cadence if you can call `suggest_new_task`. Otherwise continue to the next calendar.
 
 With the tools, read the days with `get_days`, then call `suggest_new_task` once for each workout, with `title`, `date`, `time`, `duration_minutes` and `note`. `duration_minutes` is the whole workout with its warm-up and cool-down, such as 45, and it needs a `time`. If your tool doesn't have it, put the minutes in the title. `repeats` can be every day, weekday, week or month. `reason` is one short sentence, such as "The first of your two sessions this week". Then say what you suggested and for which days. It is only added once the person accepts it in Cadence.
 
@@ -221,17 +227,19 @@ https://gymwod.bottarga.uk/progress#CODE
 - Show a long address only once, at the end: the progress page, on its own line. It opens everything they did.
 - What counts for all movements goes in one line under that link. Leave out parts that the workout doesn't have.
 
-Without the tools, give the title, day, time, length, note, the tag `gym` and the category Gym, ready to copy into a new task in Cadence.
-
-### Google Calendar
-
-{{GOOGLE}} It shows HTML, so write the same layout with `<b>` for the headings and the sets, `<a href="...">` around each name and `<br>` at the end of each line, also around "Open workout" at the top and the full address of the progress page at the end. Without such a tool, give the link below with `google` in it. It opens a new event in Google Calendar with everything filled in, and the person presses Save.
+Only if they require Cadence alone and its tools are missing, give the title, day, time, length, note, the tag `gym` and the category Gym, ready to copy into a new task in Cadence.
 
 ### Apple Calendar
 
-{{APPLE}} Its notes are plain text, where links in names don't work. So start with OPEN WORKOUT and the whole address of the workout page on the next line. Then give each movement its number, name, sets and rest on one line and its address on the next, with an empty line in between, the parts in capitals, and the progress page at the end. Without such a tool, give the link below with `apple` in it. On an iPhone, iPad or Mac, it opens the event for Apple Calendar, and the person adds it.
+Use a connected Apple Calendar tool or authorized local Calendar automation on a Mac to create the event. Its notes are plain text, where links in names don't work. So start with OPEN WORKOUT and the whole address of the workout page on the next line. Then give each movement its number, name, sets and rest on one line and its address on the next, with an empty line in between, the parts in capitals, and the progress page at the end.
+
+### Google Calendar
+
+Use a connected Google Calendar tool to create the event. It shows HTML, so write the same layout with `<b>` for the headings and the sets, `<a href="...">` around each name and `<br>` at the end of each line, also around "Open workout" at the top and the full address of the progress page at the end.
 
 ### The link that adds a workout
+
+Use the same query for both links. For Apple, replace `/calendar/google` with `/calendar/apple` and ask them to open the file and add the event. For Google, ask them to press Save.
 
 ```
 https://gymwod.bottarga.uk/calendar/google?title=Upper%20body&start=2027-01-14T18:30&minutes=45&do=dumbbell-bench-press:3%20x%208-10%2C%20rest%202%20min&do=dumbbell-row-unilateral:3%20x%2010%20each%20side

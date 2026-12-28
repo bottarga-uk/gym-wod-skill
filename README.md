@@ -31,10 +31,10 @@ Then ask for something like:
 
 ## Into your calendar
 
-When you agree on a workout, the assistant puts it in the calendar app you use, with the day, the time, how long it takes, and a note with the sets and a 3D link for each movement. It asks once which app that is, and remembers it.
+When you agree on a workout, the assistant puts it in the calendar app you use, with the day, the time, how long it takes, and a note with the sets and a 3D link for each movement. By default it tries Cadence first, then Apple Calendar, then Google Calendar. If none can write, it gives you both calendar links. Use just one to avoid duplicates.
 
 - **[Cadence](https://cadence.bottarga.uk)**, a week planner for iPhone, iPad and Mac. It shows your tasks next to your Apple Calendar, Reminders and Google Calendar, so a workout lands in a week that shows what each day really holds. Connect Cadence to your assistant, and it reads your days and suggests each workout as a task, tagged `gym`, also one that repeats every week. Nothing changes until you accept the suggestion in Cadence. Later it can move a workout to another day, or swap a movement in it, in the same way.
-- **Apple Calendar**: a link that opens the workout as a calendar event. Most other calendar apps can open it too.
+- **Apple Calendar**: a connected calendar tool or a link that opens the workout as a calendar event. Most other calendar apps can open it too.
 - **Google Calendar**: through the Google Calendar connection of your assistant, or else a link that adds the event.
 
 ## How it works
