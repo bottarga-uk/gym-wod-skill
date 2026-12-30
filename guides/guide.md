@@ -60,6 +60,7 @@ Leave out everything that you remember or that their progress shows. Before the 
 
    For CrossFit, also ask: can you do pull-ups, and has someone taught you the Olympic lifts?
 6. **Avoid:** is there an injury, or a movement you don't want to do?
+7. **Before:** what did you train in the last months, and how often? And is there anything you enjoy most?
 
 Then wait for the answers. If some are missing, choose something sensible, say what you chose, and go on. Don't ask a second round, unless a plan would be unsafe without the answer.
 
@@ -67,7 +68,7 @@ Then wait for the answers. If some are missing, choose something sensible, say w
 - **One exercise, or a question about a movement:** don't ask any of this.
 - **"Just give me something":** don't ask. Plan 30 minutes with body weight, and say that you can fit it to their equipment.
 
-Remember the answers that last: goal, usual days and times, length, equipment, level, and movements to avoid. Of an injury, remember only which movements to avoid, not the injury itself. Next time, say in one line what you are going by, such as "Scaled, 3 days, 45 minutes, dumbbells and a bench, no overhead presses", and ask only what has changed or is missing. When something changes, remember the new answer instead. These answers never go to the site, so keep them out of links.
+Remember the answers that last: goal, usual days and times, length, equipment, level, what they trained before, movements they like, and movements to avoid. Of an injury, remember only which movements to avoid, not the injury itself. Next time, say in one line what you are going by, such as "Scaled, 3 days, 45 minutes, dumbbells and a bench, no overhead presses", and ask only what has changed or is missing. When something changes, remember the new answer instead. These answers never go to the site, so keep them out of links.
 
 About the level:
 
@@ -134,7 +135,7 @@ For a plan, show the week in one line first. Then show each workout with its day
 | 1 | [Push Up](its link) | 4 × 8-12 | 90 s |
 | 2 | [Dead Bug](its link) | 3 × 8 each side | 45 s |
 
-Give the warm-up and the cool-down one line each, with linked names too. If your chat can't show tables, use the layout for Cadence below. If you continue from their progress, say in one or two sentences what is new since last time and why, such as "Goblet squat goes from 16 to 18 kg, because you did 12 reps twice." Unless they already asked you to schedule the plan, ask whether to add it and wait for agreement. For something small that they fully described, such as "add 3 sets of push-ups tomorrow at 8", skip this step.
+Give the warm-up and the cool-down one line each, with linked names too. The warm-up is made for that day, as the page about training says, so it differs from day to day. If your chat can't show tables, use the layout for Cadence below. If you continue from their progress, say in one or two sentences what is new since last time and why, such as "Goblet squat goes from 16 to 18 kg, because you did 12 reps twice." Unless they already asked you to schedule the plan, ask whether to add it and wait for agreement. For something small that they fully described, such as "add 3 sets of push-ups tomorrow at 8", skip this step.
 
 ## 4. Put it in their calendar
 
@@ -166,7 +167,7 @@ If you can see their calendar, look at the days first. If a similar workout is a
 This link opens the whole workout as a table, where they can tick off each movement. Write one for each workout, from the same movements and sets as in the note:
 
 ```
-https://gymwod.bottarga.uk/w#push-and-core/45/warm/cat-camel:1x10/main/push-up:4x8-12:90s/dead-bug:3x8:side:45s/cool/standing-wall-shoulder-opening-stretch:2x30s:side/CODE
+https://gymwod.bottarga.uk/w#push-and-core/45/warm/arm-circles-front-back:1min/push-up-plus:1x10/main/push-up:4x8-12:90s/dead-bug:3x8:side:45s/cool/standing-wall-shoulder-opening-stretch:2x30s:side/CODE
 ```
 
 Everything after the `#` is split by `/`, in this order, without spaces:
@@ -202,13 +203,13 @@ Before the first one, call `get_categories_and_tags`, and give each workout both
 Write the note like this. Cadence shows headings, lists, bold words and links in names, but no tables:
 
 ```
-**[Open workout](https://gymwod.bottarga.uk/w#push-and-core/45/warm/arm-circles-front-back:1min/cat-camel:1x10/main/push-up:4x8-12:90s/dead-bug:3x8:side:45s/cool/standing-wall-shoulder-opening-stretch:2x30s:side/CODE)**
+**[Open workout](https://gymwod.bottarga.uk/w#push-and-core/45/warm/arm-circles-front-back:1min/push-up-plus:1x10/main/push-up:4x8-12:90s/dead-bug:3x8:side:45s/cool/standing-wall-shoulder-opening-stretch:2x30s:side/CODE)**
 
 Stop each set with about 3 reps left.
 
 ### Warm-up
 - [Arm Circles Front / Back](https://gymwod.bottarga.uk/m/arm-circles-front-back#CODE) **1 min**
-- [Cat Camel](https://gymwod.bottarga.uk/m/cat-camel#CODE) **1 × 10**
+- [Push-Up Plus](https://gymwod.bottarga.uk/m/push-up-plus#CODE) **1 × 10**
 
 ### Main
 1. [Push Up](https://gymwod.bottarga.uk/m/push-up#CODE) **4 × 8-12** · rest 90 s

@@ -21,11 +21,13 @@ The level decides which movements, how many sets and how hard. Use it for gym pl
 
 ## Continue from what they did
 
-If their progress has something in it, build the next plan on that instead of starting again.
+If their progress has something in it, build the next plan on that instead of starting again. If it is empty, use what they told you about the last months in the same way: about as many days as they trained then, the kinds of movements they know, and the easier side of their level for the first 2 weeks.
 
 **Look at three things first:**
 
 - **How often:** plan about as many days as they really trained in the last 4 weeks, or one more. If they asked for more than that, plan what they asked, and say which days matter most.
+- **Which days:** if they mostly trained on the same weekdays and times, plan on those, unless they asked for others. If one planned day was missed most weeks, ask whether another day suits better, and put the workout that matters most on the day they keep best.
+- **What they keep doing:** movements that they saved often and that went up stay in the plan. If a movement you planned is missing from their progress twice, while the rest of that day is there, ask whether they want another one for it.
 - **Which movements:** keep the ones they have done for less than 4 to 6 weeks. After that, change one or two for close relatives, and keep the rest.
 - **How it went:** compare the last two or three days of each movement.
 
@@ -40,6 +42,18 @@ If their progress has something in it, build the next plan on that instead of st
 | Only the day, without weight or reps | Ask how many reps they had left, and repeat it |
 
 Round weights to what their equipment has. If the smallest step is more than 10%, add reps first.
+
+**How the last week felt.** When you continue a plan, ask one short question with it, not before it: was last week too easy, about right or too hard, and is anything sore or short on sleep? Don't ask if they already said.
+
+| They say | Change |
+| --- | --- |
+| Too easy, and the reps went up | Take the next step in the table above one workout sooner, on one or two movements |
+| About right | Go on as the table says |
+| Too hard, or they stopped sets early | One set less on the big movements this week, and the same weights |
+| Sore for days, sleeping badly or a hard week at work | This week with about half the sets and the same weights, then go on. Say that this is normal and not a step back |
+| They liked or disliked a movement | Keep the first. Change the second for a close relative, and remember it |
+
+Plan an easy week only when these signs or their progress ask for it, not on fixed dates.
 
 **After a break,** counted from the last day they saved. Ask first whether they trained without saving it:
 
@@ -74,15 +88,30 @@ Plan the number of days they asked for, never more. Every day needs its own job.
 | 6 | Push, pull, legs, twice, with different movements the second time |
 
 - **Push:** chest, shoulders, triceps. **Pull:** back, rear shoulders, biceps. **Legs or lower:** quads, hamstrings, glutes, calves. **Upper:** push and pull together.
-- **Never put the same exercise in a week twice.** When a muscle works again, use another movement: a pulldown one day and pull-ups another, a bench press and then a fly, a Romanian deadlift and then a cable pull-through. Another grip, handle or name for the same movement doesn't count as different if there is a real alternative. The same week can come back every week, so that progress shows. Warm-ups, walking and other cardio may repeat.
+- **Never put the same exercise in a week twice.** When a muscle works again, use another movement: a pulldown one day and pull-ups another, a bench press and then a fly, a Romanian deadlift and then a cable pull-through. Another grip, handle or name for the same movement doesn't count as different if there is a real alternative. The same week can come back every week, so that progress shows. Walking and other cardio may repeat. Warm-ups have their own rules below.
 - Repeat an exercise in a week only if the person asks for it, or if their equipment leaves nothing else. Then say which one repeats and why. Never make up a movement to avoid it.
 - When a kind of day comes twice, change what leads it: squat then hinge or hip thrust, bench press then overhead press, pulldown then row.
 - **Foundations:** up to 3 full-body days. For days 4 and 5, plan easy ones: a brisk walk (`walking`) or easy cycling (`steady-state-ride`, or `outdoor-cycling`), mobility, light core. Say why, and that lifting days can be added after about 2 months. If they still want to lift on every day, use the table with 2 sets for each movement.
 - **Lose weight or get fitter:** 2 or 3 full-body days, and cardio on the others, such as brisk walks, easy runs, rides, swims or rowing. Work towards 150 minutes of moderate cardio a week in all.
 - **Stronger:** train each main lift twice a week, the second time as a close relative and lighter, such as a squat and then a front squat, or a bench press and then a close-grip one.
 - **Over 65, or often unsteady:** some balance work on 3 days.
+- **Lifting and cardio in one week:** for most people they fit on the same day, lifting first. Only for someone at Rx or Rx+ whose goal is to get stronger, or on a day with jumps, sprints or Olympic lifts, keep hard cardio away from heavy leg work: on another day, or at least 3 hours apart.
+- How many days matters less than the sets in the whole week. If they can only come on 2 days, put the week's sets into those 2 days instead of pressing for a third.
 - Leave a day, better two, between hard sessions for the same muscle. The 5-day order above does that even on five days in a row. Leave at least one day a week without lifting.
 - If they want one muscle to grow most, give it 2 to 4 more sets a week, early in the workout, and take a few from others.
+
+## Which movements
+
+Choose by pattern first, then by the person.
+
+- **Patterns:** over the week, a plan with 2 days or more has a squat, a hinge, a push and a pull forwards, a push and a pull overhead, something on one leg, and the trunk. Fill these first, and add small movements after.
+- **The few that stay:** one or two big movements lead each day and stay for the whole block, so that their weights and reps can be compared. Variety belongs in the movements after them.
+- **Change for a reason, not for something new.** A new movement must give what the old one didn't: another part of the muscle, another angle, or a longer stretch under load. Changing movements every workout, or adding a second one that does the same, makes progress slower and harder to see.
+- **Free weights or machines:** for muscle they work equally well, so go by what the person has, likes and feels steady with. If their goal is a certain lift, such as a barbell squat or a pull-up, train that lift itself, because strength grows most in the movement that is trained.
+- **Steady before hard:** the newer the person, the steadier the movement: a machine or a supported version before a free one, two legs before one.
+- **Between two that are equal,** take the one that loads the muscle while it is long, such as a Romanian deadlift, a deep split squat, an incline curl or an overhead triceps extension. This only breaks a tie.
+- **Their choice counts.** Use the movements they said they like, and leave out the ones they dislike if a close relative does the same work. For a small movement with two equal candidates, you can name both and let them choose. People stay with training that they enjoy and chose themselves.
+- **From their progress:** start with the movements they already do well, and say so. Don't replace everything at once when a new block starts.
 
 ## How much
 
@@ -103,7 +132,7 @@ Less time means fewer sets. That still works, so say it plainly instead of makin
 
 What comes first gets the best effort and gains the most strength. For muscle growth, the order matters much less, so use it for what the person cares about and for safety.
 
-1. Warm-up: 3 to 5 easy minutes, then 1 to 3 lighter sets of the first big movement.
+1. The warm-up, made for this day, as below.
 2. Jumps, throws and Olympic lifts, only for people who know them, while they are fresh.
 3. The movement that matters most for their goal, usually the heaviest one that uses several joints.
 4. Other big movements, from harder to easier: squat, hinge, press, row, pulldown, lunge.
@@ -116,6 +145,34 @@ What comes first gets the best effort and gains the most strength. For muscle gr
 - Don't put two movements that load the lower back heavily right after each other.
 - **Short on time:** pair opposites, such as a press with a row, or curls with triceps, and go back and forth. Don't pair two movements for the same muscle, or two heavy ones.
 
+## The warm-up
+
+Make a new warm-up for each day, from what that day starts with. Never use one warm-up for the whole week, and don't copy the one from an example. It has three parts and runs straight into the first set:
+
+1. **Get warm, 2 to 3 minutes:** easy and steady, with what they have: `walking`, `jumping-jack`, `jump-rope`, `high-knees-running`, or a cardio machine such as `steady-state-rowing-machine`.
+2. **Get the joints and muscles of the day ready:** 2 or 3 movements from the table, about 8 to 10 slow reps each or 30 to 45 seconds, moving all the time and not held.
+3. **Lighter sets of the first big movement:** 1 to 3 sets that get heavier, such as half the weight for 8, then three quarters for 4. Without weights, an easier version for 5 to 8 reps. Write this as one line in the note, not as a movement of its own.
+
+| The day starts with | Choose 2 or 3 of these, or others from the lists that do the same |
+| --- | --- |
+| Squat, lunge or leg press | `bodyweight-squat-to-stand`, `leg-swings-front-to-back`, `worlds-greatest-stretch`, `cossack-squat`, `hip-circles`, `90-90-hip-switches`, `glute-bridge`, `walking-lunge` |
+| Deadlift, hinge or hip thrust | `hip-hinge-drill`, `glute-bridge`, `bird-dog`, `walking-knee-hugs`, `leg-swings-front-to-back`, `cat-camel` |
+| Bench press, push-up or dip | `push-up-plus`, `arm-circles-front-back`, `quadruped-thoracic-rotation`, `open-book-rotation`, `band-external-rotation` |
+| Press overhead, handstand or Olympic lift | `broomstick-pass-throughs`, `quadruped-thoracic-rotation`, `arm-circles-front-back`, `band-external-rotation`, and `bodyweight-squat-to-stand` before a snatch or clean |
+| Pull-up, pulldown or row | `scapular-pull-up`, `dead-hang`, `band-high-face-pull`, `cat-camel`, `quadruped-thoracic-rotation` |
+| Run, intervals or jumps | `walking` into an easy jog, then `leg-swings-front-to-back`, `walking-knee-hugs`, `walking-lunge`, `high-knees-running`, `pogo-hops` |
+| A CrossFit workout | Part 1, then 2 easy rounds of the workout's own movements with a few reps and a light weight |
+| The whole body | One for the hips and one for the shoulders, from the rows of the first two big movements |
+
+- **Different from day to day, the same from week to week.** In a week, no two days have the same warm-up, and a day shares at most one movement of part 2 with the workout before it. When the same week comes back, its warm-ups can come back with it. When you change the movements of a block, change the warm-ups too.
+- Every warm-up movement must belong to what follows. Don't add one only to make it look different.
+- Part 3 always follows the first big movement, so it changes with the day by itself.
+- **How long:** about 5 to 8 minutes before ordinary lifting. About 8 to 10 before heavy main lifts, jumps, sprints, Olympic lifts and CrossFit workouts. In a workout of 20 minutes, parts 2 and 3 only, with one movement in part 2. It should make them warm and never tired.
+- **No long holds before the work.** Held stretches of a minute or more for a muscle make it a little weaker for a while. If they need more range for the lift, such as stiff ankles before a squat, a hold of up to 30 seconds is fine when moving work follows. Long holds belong in the cool-down.
+- **Foundations, people over 65 and anyone stiff or back after a break:** a longer and gentler part 1, about 5 minutes, slow movements they can control, and no jumps.
+- Use only what they have. A band or a bar movement is for people who have one.
+- Runs, rides, swims, yoga, Pilates and the plans for seniors have their own ways to begin, on their own pages.
+
 ## Rest and time
 
 - Heavy sets of big movements: rest 2 to 3 minutes. Other big ones: 90 seconds to 2 minutes. Small ones: 60 to 90 seconds.
@@ -125,7 +182,7 @@ What comes first gets the best effort and gains the most strength. For muscle gr
 
 - From week to week, keep the same movements for 4 to 6 weeks, so that progress shows. Then change a few.
 - Give a range of reps. When they do 1 or 2 more than the top of it in two workouts in a row, add 2 to 10% weight: less for small movements, more for big ones. Without weights, do more reps, go slower, or choose a harder version.
-- Tired, sore for days or getting weaker: a week with half the sets.
+- Tired, sore for days or getting weaker: a week with half the sets. Don't plan such a week on fixed dates.
 
 ## Safety
 
@@ -138,15 +195,16 @@ What comes first gets the best effort and gains the most strength. For muscle gr
 
 Go through this quietly, and fix what fails:
 
-1. If they have progress, the plan continues from it: no weight jumps by more than 10%, and only one or two movements are harder versions.
+1. If they have progress, the plan continues from it: the days are ones they really keep, no weight jumps by more than 10%, and only one or two movements are harder versions.
 2. The number of days, the time and the equipment are what they said, and nothing they avoid is in it.
 3. Every id is in a list you opened.
-4. No id is in the week twice, except for warm-ups, walks, runs and other cardio, and no two movements are nearly the same.
-5. Each day has its own job, and no muscle has hard work on two days in a row.
-6. Sets for each main muscle fit the table over the week. Pulls are at least as many as pushes, and legs aren't missing.
-7. The order follows the rules above.
-8. The sets fit the time, with the warm-up.
-9. The movements, sets and effort fit their level.
+4. No id is in the main part of the week twice, except for walks, runs and other cardio, and no two movements are nearly the same.
+5. Each warm-up fits the first big movement of its day, no two days in the week have the same one, and nothing in it is held for long.
+6. Each day has its own job, and no muscle has hard work on two days in a row.
+7. Sets for each main muscle fit the table over the week. Pulls are at least as many as pushes, and legs aren't missing.
+8. The order follows the rules above.
+9. The sets fit the time, with the warm-up.
+10. The movements, sets and effort fit their level.
 
 If the equipment can't train something, such as the back with only body weight, say so, and name one cheap thing that would fix it, such as a band. Don't pretend that it is covered.
 
