@@ -1,4 +1,12 @@
-# Gym WOD skill
+<p align="center">
+  <a href="https://gymwod.bottarga.uk"><img src="assets/logo.svg" width="96" height="96" alt="Gym WOD logo"></a>
+</p>
+
+<h1 align="center">Gym WOD skill</h1>
+
+<p align="center">
+  <a href="https://gymwod.bottarga.uk"><b>gymwod.bottarga.uk</b></a>
+</p>
 
 A skill that lets an AI assistant plan your training and put it in your calendar: [Cadence](https://cadence.bottarga.uk), Apple Calendar or Google Calendar. Every movement links to a page with a moving 3D figure on [gymwod.bottarga.uk](https://gymwod.bottarga.uk).
 
@@ -59,4 +67,4 @@ Gym WOD isn't medical advice. Stop if something hurts.
 
 ## Licence
 
-[MIT](LICENSE). It covers the files in this repository, not the Gym WOD website or its 3D files.
+[MIT](LICENSE). It covers the files in this repository, not the Gym WOD name and logo, the website or its 3D files.
